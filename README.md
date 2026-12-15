@@ -797,11 +797,7 @@ Using Python 3.12:
 python -m venv .venv
 ```
 
-Activate it:
-
-```powershell
-.\.venv\Scripts\Activate.ps1
-```
+The following commands use the virtual environment directly, without activating it.
 
 ### 3. Install dependencies
 
@@ -814,7 +810,7 @@ uv pip install --python .\.venv\Scripts\python.exe -r requirements.txt
 Or standard pip:
 
 ```powershell
-python -m pip install -r requirements.txt
+.\.venv\Scripts\python.exe -m pip install -r requirements.txt
 ```
 
 ---
@@ -861,7 +857,7 @@ src/.env
 From the repository root:
 
 ```powershell
-streamlit run .\src\app.py
+.\.venv\Scripts\python.exe -m streamlit run .\src\app.py
 ```
 
 Then open the local Streamlit URL shown in the terminal.
